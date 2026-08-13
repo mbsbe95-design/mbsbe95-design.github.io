@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게시판 | 게시글 목록</title>
+    <link rel="stylesheet" href="common.css">
+    <style>
+
+    </style>
+</head>
+<body>
+    <header>
+        <!-- h1+p -->
+        <h1>HTML5 게시판</h1>
+        <p>HTML5를 이용한 게시판 예제입니다.</p>
+    </header>
+    <nav class="nav">
+        <!-- ul>li*4>a -->
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="login.html">로그인</a></li>
+            <li><a href="join.html">회원가입</a></li>
+            <li><a href="list.html">게시판</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section class="search_form">
+            <h2>게시글 검색</h2>
+            <form action="list.html" method="get">
+                <label for="">검색어</label>
+                <input type="search" id="keyword" name="keyword" placeholder="검색할 게시글의 검색어를 입력">
+                <button>검색</button>
+            </form>
+        </section>
+        <section>
+            <a href="write.html">글 작성</a>
+        </section>
+        <section class="page">
+            <h2 class="page_tit">게시글 목록</h2>
+            <table border="1" cellpadding="6" cellspacing="0">
+                <caption>게시글 목록</caption>
+                <!-- thead>tr>th*5 -->
+                <thead>
+                    <tr>
+                        <th>번호</th>
+                        <th>제목</th>
+                        <th>작성자</th>
+                        <th>작성일</th>
+                        <th>조회수</th>
+                    </tr>
+                </thead> 
+                <!-- tbody>tr*5>td*5 -->
+                <tbody>
+                    <tr>
+                        <td>5</td>
+                        <td><a href="view.html">HTML을 공부합시다.</a></td>
+                        <td>이길동</td>
+                        <td>2026-08-07</td>
+                        <td>16</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><a href="view.html">HTML을 공부합시다.</a></td>
+                        <td>최길동</td>
+                        <td>2026-08-07</td>
+                        <td>17</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><a href="view.html">HTML을 공부합시다.</a></td>
+                        <td>김길동</td>
+                        <td>2026-08-07</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>CSS는 언제 배우지?</td>
+                        <td>박길동</td>
+                        <td>2026-08-06</td>
+                        <td>31</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>게시판 오픈</td>
+                        <td>관리자</td>
+                        <td>2026-08-05</td>
+                        <td>82</td>
+                    </tr>
+                </tbody> 
+            </table>
+            <p>
+                <a href="">1</a>
+                <a href="">2</a>
+                <a href="">3</a>
+                <a href="">4</a>
+                <a href="">5</a>
+            </p>
+        </section>
+    </main>
+    <footer>
+        <address>인천광역시 부평구 OO로 1004</address>
+        <p>전화: 032-123-4567</p>
+        <p>이메일: admin@test.com</p>
+        <p class="copyright"></p>
+    </footer>    
+</body>
+</html>

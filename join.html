@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+    <link rel="stylesheet" href="common.css">
+    <style>
+        
+    </style>
+</head>
+<body>
+<!-- header+nav+main+footer -->
+<header>
+    <!-- h1+p -->
+    <h1>회원가입</h1>
+    <p>회원가입이 필요합니다.</p>
+</header>
+<nav class="nav">
+    <!-- ul>li*4>a -->
+    <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="login.html">로그인</a></li>
+        <li><a href="join.html">회원가입</a></li>
+        <li><a href="list.html">게시판</a></li>
+    </ul>
+</nav>
+<form action="https://postman-echo.com/post" method="post">
+    <fieldset>
+        <legend>회원가입</legend>
+        <p>
+            <label for="id">* 아이디</label>
+            <input type="text" name="id" id="id" autofocus required minlength="4" maxlength="20" pattern="[A-Za-z0-9]{4,20}">
+        </p>
+        <p>
+            <label for="pw">* 비밀번호</label>
+            <input type="password" name="pass" id="pw" required>
+        </p>
+        <p>
+            <label for="email">* 이메일</label>
+            <input type="email" name="email" id="email" required>
+        </p>
+        <p>
+            <label for="tel">핸드폰</label>
+            <input type="tel" name="tel" id="tel" pattern="010-[0-9]{4}-[0-9]{4}">
+        </p>
+        <p>
+            <div>성별</div>
+            <input type="radio" name="gender" id="g1" value="male" checked>
+            <label for="g1">남</label>
+            <input type="radio" name="gender" id="g2" value="female">
+            <label for="g2">여</label>
+        </p>
+        <p>
+            <div>취미</div>
+            <input type="checkbox" name="hobby" id="hb1" value="game">
+            <label for="hb1">게임</label>
+            <input type="checkbox" name="hobby" id="hb2" value="music">
+            <label for="hb2">음악</label>
+        </p>
+        <p>
+            <button>회원가입</button>
+        </p>
+    </fieldset>
+</form>
+<footer>
+    <address>인천광역시 부평구 OO로 1004</address>
+    <p>전화: 032-123-4567</p>
+    <p>이메일: admin@test.com</p>
+    <p class="copyright"></p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>게시판 | 게시글쓰기</title>
+    <link rel="stylesheet" href="common.css">
+    <style>
+
+    </style>
+</head>
+<body>
+<header>
+	<!-- h1+p -->
+	<h1>HTML5 게시판</h1>
+	<p>HTML5를 이용한 게시판 예제입니다.</p>
+</header>
+<nav class="nav">
+	<!-- ul>li*4>a -->
+	<ul>
+		<li><a href="index.html">HOME</a></li>
+		<li><a href="login.html">로그인</a></li>
+		<li><a href="join.html">회원가입</a></li>
+		<li><a href="list.html">게시판</a></li>
+	</ul>
+</nav>
+<form action="https://postman-echo.com/post" method="post">
+	<fieldset>
+		<legend>게시글 작성</legend>
+		<p>
+			<label for="title">제목</label>
+			<input type="text" id="title" maxlength="120" placeholder="120자 이내 제목 입력" required>
+		</p>
+		<p>
+			<label for="writer">작성자</label>
+			<input type="text" id="writer">
+		</p>
+		<p>
+			<label for="category">카테고리</label>
+			<select id="category">
+				<option selected>공지</option>
+				<option>질문</option>
+				<option>자유</option>
+			</select>
+		</p>
+		<p>
+			<label for="content">내용</label>
+			<textarea id="content" rows="10" cols="50"></textarea>
+		</p>
+		<p>
+			<label for="file">첨부파일</label>
+			<input type="file" id="file" accept=".pdf, .docx, .doc, .txt, .hwp, .hwpx">
+		</p>
+		<button>등록</button>
+	</fieldset>
+</form>
+<section>
+	<a href="list.html">글 목록으로</a>
+</section>
+<footer>
+	<address>인천광역시 부평구 OO로 1004</address>
+	<p>전화: 032-123-4567</p>
+	<p>이메일: admin@test.com</p>
+	<p class="copyright"></p>
+</footer> 
+</body>
+</html>

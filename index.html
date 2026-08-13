@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML5 게시판</title>
+    <link rel="stylesheet" href="common.css">
+    <style>
+    *   body {
+            margin: 0;
+            font-family:
+                Arial,
+                "Noto Sans KR",
+                sans-serif;
+            line-height: 1.7;
+            background-color: #eeeeee;
+            color: #666464;}
+        header {
+            text-align: center;
+            color: #666464;
+        }
+        figure {
+            display: flex;
+        }
+        figure img {
+            border-radius: 15px;
+        }
+        figcaption {
+            text-align: center;
+            color: #666464;
+            margin: 30px;
+            border: 2px solid #ddd;
+            width: 900px;
+            border-radius: 15px;
+        }
+        .nav {
+            border-top: 2px solid #ddd;
+            border-bottom: 2px solid #ddd;
+            border-style: dashed;
+            border-left: none;
+            border-right: none;
+        }
+        .nav ul {
+            display: flex;
+            justify-content:center;
+            gap: 50px;
+            list-style: none;
+            margin-top: 7px;
+            margin-bottom: 7px;
+        }
+        .nav a {
+            text-decoration: none;
+            color: #7e7b7b;
+        }
+        .nav a:hover {
+            color: #b38b6d;
+        }
+        hr {
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <!-- header+nav+main+footer -->
+    <header>
+        <!-- h1+p -->
+        <h1>MY HOME</h1>
+    </header>
+    <nav class="nav">
+        <!-- ul>li*4>a -->
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="login.html">로그인</a></li>
+            <li><a href="join.html">회원가입</a></li>
+            <li><a href="list.html">게시판</a></li>
+        </ul>
+    </nav>
+    <main>
+        <!-- figure>img+figcaption -->
+        <figure>
+            <img src="wonyoung.jpg" alt="비주얼배너">
+            <figcaption>홈페이지 소개</figcaption>
+        </figure>
+        <hr>
+        <!-- section.page*4>h2.page_tit -->
+        <section class="page">
+            <h2 class="page_tit">공지사항</h2>
+            <!-- article*2>h3.art_tit+p -->
+            <article>
+                <h3 class="art_tit">홈페이가 오픈되었습니다.</h3>
+                <p>HTML5 게시판 프로젝트입니다.</p>
+            </article>
+            <article>
+                <h3 class="art_tit">회원가입 안내</h3>
+                <p>회원가입 후 게시글을 작성할 수 있습니다.</p>
+            </article> 
+        </section>
+        <hr>
+        <section class="page">
+            <h2 class="page_tit">최신 게시글</h2>
+            <table border="1" cellpadding="6" cellspacing="0">
+                <caption>최신 게시글</caption>
+                <!-- thead>tr>th*5 -->
+                <thead>
+                    <tr>
+                        <th>번호</th>
+                        <th>제목</th>
+                        <th>작성자</th>
+                        <th>작성일</th>
+                        <th>조회수</th>
+                    </tr>
+                </thead> 
+                <!-- tbody>tr*3>td*5 -->
+                <tbody>
+                    <tr>
+                        <td>3</td>
+                        <td><a href="view.html">HTML을 공부합시다.</a></td>
+                        <td>김길동</td>
+                        <td>2026-08-07</td>
+                        <td>15</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>CSS는 언제 배우지?</td>
+                        <td>박길동</td>
+                        <td>2026-08-06</td>
+                        <td>31</td>
+                    </tr>
+                    <tr>
+                        <td>1</td>
+                        <td>게시판 오픈</td>
+                        <td>관리자</td>
+                        <td>2026-08-05</td>
+                        <td>82</td>
+                    </tr>
+                </tbody> 
+            </table>
+        </section>
+        <hr>
+        <section class="page">
+            <h2 class="page_tit">게시글 검색</h2>
+            <!-- form>label+input[type=search]+button -->
+            <form action="list.html" method="get">
+                <label for="">검색어</label>
+                <input type="search" id="keyword" name="keyword" placeholder="검색할 게시글의 검색어를 입력">
+                <button>검색</button>
+            </form> 
+        </section>
+        <hr>
+        <section class="page">
+            <h2 class="page_tit">사이트 소개</h2>
+            <figure>
+                <img src="layout.jpg" alt="사이트 소개">
+                <figcaption>HTML5 레이아웃을 소개합니다.</figcaption>
+            </figure>
+            <p>HTML5 태그 구조를 연습하기 위한 프로젝트입니다.</p>
+            <p>HTML5와 웹 표준을 기반으로 레이아웃의 구조를 작성합니다.</p>
+        </section> 
+        <hr>
+    </main>
+    <footer>
+        <address>인천광역시 부평구 OO로 1004</address>
+        <p>전화: 032-123-4567</p>
+        <p>이메일: admin@test.com</p>
+        <p class="copyright"></p>
+    </footer>
+</body>
+</html>
